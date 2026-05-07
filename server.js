@@ -91,7 +91,7 @@ const server = http.createServer((req, res) => {
   req.on("end", () => {
     try {
       const dados = JSON.parse(body);
-      const endereco = dados.endereco || "";
+      const endereco = dados.endereco_entrega || "";
 
       if (!endereco.trim()) {
         res.writeHead(400, { "Content-Type": "application/json" });
